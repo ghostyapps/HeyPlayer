@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HeyPlayer</string>
+    <string name="welcome_subtitle">Your folders are your albums.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Manage your music library and folders.</string>
+    <string name="select_folder">SELECT FOLDER</string>
+    <string name="go_back">GO BACK</string>
+    <string name="no_folder_selected">No folder selected yet.</string>
+</resources>
